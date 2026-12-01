@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impact Communication Consult | Control the Narrative</title>
+  <meta name="description" content="Impact Communication Consult – Your Reputation, Our Craft. Shaping Narratives, Building Legacies. Strategic PR, Brand Building, Media Relations & more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --burgundy: #6B1E2E;
+      --burgundy-dark: #4A1520;
+      --burgundy-light: #9B2D3C;
+      --cream: #F9F5F6;
+      --white: #ffffff;
+      --text: #2c2c2c;
+      --text-light: #5a5a5a;
+      --shadow: 0 10px 40px rgba(107, 30, 46, 0.12);
+      --radius: 12px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: 0.3s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ========== NAV ========== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(249, 245, 246, 0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+      transition: 0.3s;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo img {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .nav-links a:hover {
+      color: var(--burgundy);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 28px;
+      background: var(--burgundy);
+      color: var(--white) !important;
+      border: none;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 4px 15px rgba(107, 30, 46, 0.3);
+    }
+
+    .btn:hover {
+      background: var(--burgundy-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(107, 30, 46, 0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--burgundy) !important;
+      border: 2px solid var(--burgundy);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: var(--burgundy);
+      color: var(--white) !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .menu-toggle span {
+      width: 26px;
+      height: 3px;
+      background: var(--burgundy);
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+      background: linear-gradient(135deg, var(--cream) 0%, #f0e6e8 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(107,30,46,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      color: var(--burgundy-dark);
+      margin-bottom: 16px;
+    }
+
+    .hero-tagline {
+      font-size: 1.25rem;
+      color: var(--burgundy-light);
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      margin-bottom: 32px;
+      max-width: 520px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hero-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      border: 1px solid rgba(107,30,46,0.08);
+    }
+
+    .hero-card img {
+      max-height: 140px;
+      margin: 0 auto 24px;
+      object-fit: contain;
+    }
+
+    .hero-card h3 {
+      color: var(--burgundy);
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+    }
+
+    .hero-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+
+    /* ========== SECTIONS ========== */
+    section {
+      padding: 90px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 56px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 4vw, 2.6rem);
+      color: var(--burgundy-dark);
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-light);
+      font-size: 1.05rem;
+    }
+
+    .accent {
+      color: var(--burgundy);
+    }
+
+    /* ========== ABOUT ========== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about-image {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 420px;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-content h2 {
+      font-size: 2.2rem;
+      color: var(--burgundy-dark);
+      margin-bottom: 20px;
+    }
+
+    .about-content p {
+      color: var(--text-light);
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+
+    .vision-mission {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .vm-card {
+      background: var(--white);
+      padding: 24px;
+      border-radius: var(--radius);
+      border-left: 4px solid var(--burgundy);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    }
+
+    .vm-card h4 {
+      color: var(--burgundy);
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .vm-card p {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      margin: 0;
+    }
+
+    /* ========== SERVICES ========== */
+    .services {
+      background: var(--white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--cream);
+      padding: 36px 28px;
+      border-radius: var(--radius);
+      transition: 0.35s;
+      border: 1px solid transparent;
+      height: 100%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+      border-color: rgba(107,30,46,0.15);
+      background: var(--white);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--burgundy), var(--burgundy-light));
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: white;
+      font-size: 1.5rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      color: var(--burgundy-dark);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+
+    /* ========== WHY US ========== */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 36px 24px;
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: 0 4px 25px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .why-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .why-num {
+      width: 48px;
+      height: 48px;
+      background: var(--burgundy);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin: 0 auto 18px;
+    }
+
+    .why-card h3 {
+      color: var(--burgundy-dark);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .why-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+
+    .why-quote {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 1.35rem;
+      font-family: 'Playfair Display', serif;
+      color: var(--burgundy);
+      font-style: italic;
+    }
+
+    /* ========== CONTACT ========== */
+    .contact {
+      background: linear-gradient(160deg, var(--burgundy-dark) 0%, var(--burgundy) 100%);
+      color: white;
+    }
+
+    .contact .section-header h2,
+    .contact .section-header p {
+      color: white;
+    }
+
+    .contact .section-header p {
+      opacity: 0.9;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .contact-info h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-item .icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.2rem;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .social-links a {
+      width: 46px;
+      height: 46px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: white;
+      color: var(--burgundy);
+      transform: translateY(-3px);
+    }
+
+    .contact-form {
+      background: white;
+      padding: 40px 36px;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    }
+
+    .contact-form h3 {
+      color: var(--burgundy-dark);
+      margin-bottom: 8px;
+      font-size: 1.5rem;
+    }
+
+    .contact-form > p {
+      color: var(--text-light);
+      margin-bottom: 28px;
+      font-size: 0.95rem;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1.5px solid #e0d5d7;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: 0.3s;
+      background: #fafafa;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--burgundy);
+      background: white;
+      box-shadow: 0 0 0 4px rgba(107,30,46,0.1);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: #2a0f16;
+      color: rgba(255,255,255,0.8);
+      padding: 60px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand img {
+      height: 60px;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+
+    .footer-brand p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      max-width: 300px;
+    }
+
+    .footer-links h4 {
+      color: white;
+      margin-bottom: 18px;
+      font-size: 1.1rem;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 992px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-card {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .vision-mission {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 30px 24px;
+        gap: 20px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        transform: translateY(-120%);
+        opacity: 0;
+        pointer-events: none;
+        transition: 0.35s;
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .hero {
+        padding: 110px 0 60px;
+        text-align: center;
+      }
+
+      .hero-btns {
+        justify-content: center;
+      }
+
+      .hero-sub {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero-content h1 {
+        font-size: 2.1rem;
+      }
+
+      .contact-form {
+        padding: 28px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">
+          <img src="https://i.postimg.cc/x9VMzzTQ/logo-png.jpg" alt="Impact Communication Consult Logo" />
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="btn">Get in Touch</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="hero-tagline">Control the Narrative.</p>
+          <h1>Your Reputation,<br />Our Craft.</h1>
+          <p class="hero-sub">Shaping Narratives, Building Legacies. We help individuals, businesses and organisations build strong brands and create lasting impressions.</p>
+          <div class="hero-btns">
+            <a href="#contact" class="btn">Start a Conversation</a>
+            <a href="#services" class="btn btn-outline">Our Services</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://i.postimg.cc/x9VMzzTQ/logo-png.jpg" alt="Impact Communication Consult" />
+          <h3>Impact Communication Consult</h3>
+          <p>Strategic Public Relations & Brand Excellence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80" alt="Professional team collaboration" />
+        </div>
+        <div class="about-content">
+          <h2>About <span class="accent">Us</span></h2>
+          <p>We are a Public Relations firm dedicated to helping individuals, businesses and organisations build strong brands, communicate effectively and create lasting impressions.</p>
+          <p>At Impact Communication Consult, every story deserves to be heard. We combine creativity, strategy and professionalism to shape narratives that build trust and drive impact.</p>
+          
+          <div class="vision-mission">
+            <div class="vm-card">
+              <h4>Our Vision</h4>
+              <p>To be the leading PR firm known for excellence, creativity and impact.</p>
+            </div>
+            <div class="vm-card">
+              <h4>Our Mission</h4>
+              <p>To help brands and individuals communicate with purpose, build trust and make an impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our <span class="accent">Services</span></h2>
+        <p>Comprehensive PR and communication solutions tailored to elevate your brand and amplify your voice.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">📢</div>
+          <h3>Strategic Public Relations</h3>
+          <p>Craft and execute PR strategies that position your brand powerfully in the public eye.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✨</div>
+          <h3>Brand Building & Identity</h3>
+          <p>Develop a distinctive brand identity and presence that resonates with your audience.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📰</div>
+          <h3>Media Relations & Publicity</h3>
+          <p>Secure meaningful media coverage and build strong relationships with key journalists.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✍️</div>
+          <h3>Content Creation & Management</h3>
+          <p>Compelling content that tells your story across platforms and engages your audience.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎉</div>
+          <h3>Event Promotion</h3>
+          <p>Strategic promotion and publicity that drives attendance and maximizes event impact.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🛡️</div>
+          <h3>Reputation Management</h3>
+          <p>Protect and enhance your reputation with proactive and responsive strategies.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎯</div>
+          <h3>Strategic Communication & Consultancy</h3>
+          <p>Expert counsel and communication frameworks that align with your business goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose <span class="accent">Us</span></h2>
+        <p>Because every story deserves to be heard — and told exceptionally well.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-num">1</div>
+          <h3>Creative Strategies</h3>
+          <p>Innovative approaches that cut through the noise and capture attention.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">2</div>
+          <h3>Professional Expertise</h3>
+          <p>Seasoned PR professionals dedicated to excellence in every engagement.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">3</div>
+          <h3>Result-Driven Solutions</h3>
+          <p>Strategies focused on measurable outcomes and real business impact.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">4</div>
+          <h3>Commitment to Excellence</h3>
+          <p>Unwavering dedication to quality, integrity and client success.</p>
+        </div>
+      </div>
+      <p class="why-quote">“Because every story deserves to be heard.”</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <p>Ready to control the narrative? Let’s start building your legacy together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="icon">✉️</div>
+            <div>
+              <strong>Email</strong><br />
+              <a href="mailto:impactcommunicationco@gmail.com">impactcommunicationco@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📷</div>
+            <div>
+              <strong>Instagram</strong><br />
+              <a href="https://www.instagram.com/impact_coms" target="_blank" rel="noopener">@impact_coms</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <strong>Location</strong><br />
+              Available for clients nationwide & remote
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/impact_coms" target="_blank" rel="noopener" title="Instagram">📷</a>
+            <a href="mailto:impactcommunicationco@gmail.com" title="Email">✉️</a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+          <p>Fill out the form and we’ll get back to you shortly.</p>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option>Strategic Public Relations</option>
+                <option>Brand Building & Identity</option>
+                <option>Media Relations & Publicity</option>
+                <option>Content Creation & Management</option>
+                <option>Event Promotion</option>
+                <option>Reputation Management</option>
+                <option>Strategic Communication & Consultancy</option>
+                <option>Other / General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your project or goals..." required></textarea>
+            </div>
+            <button type="submit" class="btn" style="width:100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="https://i.postimg.cc/x9VMzzTQ/logo-png.jpg" alt="Impact Communication Consult" />
+          <p>Control the Narrative. Your Reputation, Our Craft. Shaping Narratives, Building Legacies.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:impactcommunicationco@gmail.com">impactcommunicationco@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/impact_coms" target="_blank" rel="noopener">Instagram @impact_coms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Impact Communication Consult. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    // Close menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form (demo)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      alert('Thank you, ' + name + '! Your message has been received. We will get back to you at the earliest.\n\n(This is a demo form. To receive real emails, connect a form service like Formspree later.)');
+      this.reset();
+    });
+
+    // Smooth header shadow on scroll
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 40) {
+        header.style.boxShadow = '0 4px 30px rgba(0,0,0,0.1)';
+      } else {
+        header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.06)';
+      }
+    });
+  </script>
+</body>
+</html>
